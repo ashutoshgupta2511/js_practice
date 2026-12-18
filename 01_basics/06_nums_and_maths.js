@@ -6,7 +6,7 @@ console.log(balance);
 console.log(balance.toString()); // to convert number to string
 console.log(balance.toString().length);
 
-// console.log(balance.toFixed(2));
+// console.log(balance.toFixed(2)); // Rounds a number to 'n' decimal places and returns it as a STRING
 
 const otherNumber = 123.8966
 
