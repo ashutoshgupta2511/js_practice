@@ -31,11 +31,11 @@ console.log(newStringOne);
 console.log(newStringOne.trim()); // remove unwanted white spaces from the string
 
 const url = "https://ashutosh.com/ashutosh%20gupta"
-console.log(url.replace('%20', "-"));
+console.log(url.replace('%20', "-")); // .replace() is a string method that returns a new string with a matched piece swapped out by default, only first match is replaced 
 
 
-console.log(url.includes('ironman'));
+console.log(url.includes('ironman'));/* checks whether a URL string contains a specific word, path, or character sequence, returning true if found and false if not. */
 
 
-console.log(gameName.split('-'));
+console.log(gameName.split('-')); //.split() is a string method that divides a string into an ordered array of substrings based on a separator you provide
 
