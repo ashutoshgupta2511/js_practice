@@ -56,11 +56,28 @@ const users = [
 users[1].email; // to make changes in the object stored inside the array
 
 // console.log(tinderUser);
-console.log(Object.keys(tinderUser)); // give all keys of object
-console.log(Object.values(tinderUser)); // give all values of object
+// console.log(Object.keys(tinderUser)); // give all keys of object
+// console.log(Object.values(tinderUser)); // give all values of object
 
-console.log(Object.entries(tinderUser));// turns an object's own enumerable string-keyed properties into an array of [key, value] pairs
+// console.log(Object.entries(tinderUser));// turns an object's own enumerable string-keyed properties into an array of [key, value] pairs
 
-console.log(tinderUser.hasOwnProperty('isLoggedIn')); // check whether a property exists or nit in the object
+// console.log(tinderUser.hasOwnProperty('isLoggedIn')); // check whether a property exists or not in the object
 
+
+const course = {
+    courseName : "Js in hindi",
+    price: "999",
+    courseInstructor: "hitesh"
+}
+
+const {courseInstructor : instructor} = course
+
+// console.log(courseInstructor);
+console.log(instructor);
+
+// {
+//     "name": "ashutosh",
+//     "courseName" : "js in hindi",
+//     "price": "free",
+// }
 
