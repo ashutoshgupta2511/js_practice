@@ -4,7 +4,7 @@ const dc_heros = ["batman", "superman", "flash"]
 // const allHeros = marvel_heros.concat(dc_heros)
 // console.log(allHeros); // merge two arrays
 
-const all_new_heros = [...marvel_heros, ...dc_heros] // merge better way or industry accepted way to concatenate two arrays
+const all_new_heros = [...marvel_heros, ...dc_heros] // merge in the better way or industry accepted way to concatenate two arrays
 console.log(all_new_heros);
 
 const another_array = [1, 2, 3, [4, 5, 6], 7, [6, 7, [4, 5]]]
@@ -13,7 +13,7 @@ console.log(real_another_array);
 
 console.log(Array.from("ashutosh")); // convert the given string into array
 
-console.log(Array.from({name: "ashutosh"})); // imp -  it does not know which to convert into array the key or the variable
+console.log(Array.from({name: "ashutosh"})); // imp -  it does not know which to convert into array, the key or the variable
 
 let score1 = 100
 let score2 =  200
