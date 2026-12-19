@@ -24,7 +24,7 @@ function addTwoNumber(number1, number2){
 
 // addTwoNumber("3", 4)
 const result = addTwoNumber(3, 4)
-console.log(result);
+// console.log(result);
 
 function loginInUserMessage(username = "sam"){
     if (username === undefined) {
@@ -34,4 +34,10 @@ function loginInUserMessage(username = "sam"){
     return `${username} just logged in`
 }
 
-console.log(loginInUserMessage("ashutosh"));
+// console.log(loginInUserMessage("ashutosh"));
+
+function calculateCartPrice(...num1){
+    return num1
+}
+
+console.log(calculateCartPrice(200, 400, 500, 600));
