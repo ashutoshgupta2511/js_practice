@@ -21,10 +21,10 @@
 // // "" => false
 // // "ashutosh" => true
 
-// let someNumber =  33
-// let stringNumber = String(someNumber)
-// console.log(typeof stringNumber);
-// console.log(stringNumber);
+let someNumber =  33
+let stringNumber = String(someNumber)
+console.log(typeof stringNumber);
+console.log(stringNumber);
 
 //****************operations **************** */
 

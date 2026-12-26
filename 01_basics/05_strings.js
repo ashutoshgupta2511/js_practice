@@ -39,3 +39,11 @@ console.log(url.includes('ironman'));/* checks whether a URL string contains a s
 
 console.log(gameName.split('-')); //.split() is a string method that divides a string into an ordered array of substrings based on a separator you provide
 
+
+
+
+
+
+
+
+

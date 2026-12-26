@@ -31,3 +31,4 @@ const min=  10 // sometimes we have to use min or max value to generate random n
 const max= 20
 console.log(Math.floor(Math.random()* (max - min + 1)) + min); // generate number from 10 to 20 using min and max
 
+

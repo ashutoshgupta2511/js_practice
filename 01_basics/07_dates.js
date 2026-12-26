@@ -2,9 +2,9 @@
 
 let myDate = new Date() // declaration of date 
 // console.log(myDate);
-// console.log(myDate.toString());
-// console.log(myDate.toDateString());
-// console.log(myDate.toLocaleString()); // converts into human readable string format
+// console.log(myDate.toString()); // "Sat Dec 26 2026 01:29:00 GMT+0530 (India Standard Time)"
+// console.log(myDate.toDateString()); // "Sat Dec 26 2026"
+// console.log(myDate.toLocaleString()); // converts into human readable string format // "26/12/2026, 1:29:00 am"
 
 // console.log(typeof myDate); // date is a object
 
