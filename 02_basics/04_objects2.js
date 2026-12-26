@@ -27,7 +27,7 @@ const obj1 ={1: "a", 2: "b"}
 const obj2 = {3: "a", 4: "b"}
 
 // const obj3 = Object.assign({}, obj1, obj2) 
-// // merge objects, we write {} cause when we merge objects and whatever the new object generated stores in this {} which acts as a target object otherwise it will store in obj1 like in this example
+// // merge objects, we write {} because when we merge objects and whatever the new object generated stores in this {} which acts as a target object otherwise it will store in obj1 like in this example
 
 
 const obj3 = {...obj1, ...obj2} // this is a much better or most used way of merging objects
