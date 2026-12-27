@@ -41,3 +41,33 @@ function calculateCartPrice(...num1){
 }
 
 console.log(calculateCartPrice(200, 400, 500, 600));
+
+const user = {
+    username :"ashutosh",
+    price: 400,
+
+}
+
+function handleNewObject(anyObject){
+    console.log(`the username is ${anyObject.username} and price is ${anyObject.price}`);
+    
+}
+
+// handleNewObject(user)
+
+handleNewObject({
+    username: "ashutosh",
+    price: 600,
+})
+
+const newArray = [200,500,600,599]
+
+function secondValue(anyArray){
+    return anyArray[1]
+
+}
+
+// console.log(secondValue(newArray));
+console.log(secondValue([200,700,877]));
+
+
