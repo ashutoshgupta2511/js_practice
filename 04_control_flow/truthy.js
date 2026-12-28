@@ -19,7 +19,7 @@ if (Object.keys(emptyObject).length===0) {
     
 }
 
-// Nullish coalescing Operator (??) : null undefined
+// Nullish coalescing Operator (??) : for catching null and undefined
 let val1 
 // val1 = 5 ?? 10
 // // val 1 = null ??10
